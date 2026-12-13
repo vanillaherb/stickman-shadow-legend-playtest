@@ -1,0 +1,293 @@
+
+kai.png
+size: 523,1028
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 288, 148
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 261, 145
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+JJ
+  rotate: false
+  xy: 379, 735
+  size: 70, 51
+  orig: 74, 55
+  offset: 2, 2
+  index: -1
+JJ_FX
+  rotate: false
+  xy: 344, 12
+  size: 140, 91
+  orig: 144, 95
+  offset: 2, 2
+  index: -1
+PF_FX
+  rotate: false
+  xy: 407, 123
+  size: 100, 242
+  orig: 100, 243
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 475, 576
+  size: 32, 144
+  orig: 32, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 315, 724
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 237, 725
+  size: 76, 61
+  orig: 80, 65
+  offset: 2, 2
+  index: -1
+TF1
+  rotate: false
+  xy: 309, 61
+  size: 33, 64
+  orig: 37, 68
+  offset: 2, 2
+  index: -1
+TJ_FX
+  rotate: false
+  xy: 243, 420
+  size: 80, 101
+  orig: 84, 105
+  offset: 2, 2
+  index: -1
+WQ
+  rotate: false
+  xy: 460, 722
+  size: 61, 304
+  orig: 65, 308
+  offset: 2, 2
+  index: -1
+WQ_1
+  rotate: false
+  xy: 407, 480
+  size: 58, 118
+  orig: 59, 119
+  offset: 0, 0
+  index: -1
+WQ_FX
+  rotate: false
+  xy: 326, 239
+  size: 79, 359
+  orig: 83, 363
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 288, 232
+  size: 23, 96
+  orig: 27, 101
+  offset: 2, 3
+  index: -1
+XBJ
+  rotate: false
+  xy: 467, 478
+  size: 49, 96
+  orig: 53, 100
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 243, 225
+  size: 43, 103
+  orig: 43, 103
+  offset: 0, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 407, 367
+  size: 57, 111
+  orig: 57, 111
+  offset: 0, 0
+  index: -1
+YD
+  rotate: false
+  xy: 2, 7
+  size: 47, 29
+  orig: 51, 33
+  offset: 2, 2
+  index: -1
+YJ
+  rotate: false
+  xy: 466, 371
+  size: 22, 15
+  orig: 26, 19
+  offset: 2, 2
+  index: -1
+YJ_FX
+  rotate: false
+  xy: 83, 8
+  size: 34, 28
+  orig: 39, 33
+  offset: 2, 2
+  index: -1
+fx/bz_000
+  rotate: false
+  xy: 261, 119
+  size: 16, 24
+  orig: 32, 64
+  offset: 8, 0
+  index: -1
+fx/bz_001
+  rotate: false
+  xy: 185, 239
+  size: 27, 44
+  orig: 32, 64
+  offset: 2, 2
+  index: -1
+fx/bz_002
+  rotate: false
+  xy: 120, 235
+  size: 30, 48
+  orig: 32, 64
+  offset: 1, 8
+  index: -1
+fx/bz_003
+  rotate: false
+  xy: 152, 239
+  size: 31, 44
+  orig: 32, 64
+  offset: 1, 15
+  index: -1
+fx/bz_004
+  rotate: false
+  xy: 261, 50
+  size: 30, 39
+  orig: 32, 64
+  offset: 2, 23
+  index: -1
+fx/bz_005
+  rotate: false
+  xy: 51, 2
+  size: 30, 34
+  orig: 32, 64
+  offset: 2, 29
+  index: -1
+fx/bz_006
+  rotate: false
+  xy: 293, 32
+  size: 30, 27
+  orig: 32, 64
+  offset: 1, 37
+  index: -1
+fx/bz_007
+  rotate: false
+  xy: 214, 262
+  size: 27, 21
+  orig: 32, 64
+  offset: 2, 42
+  index: -1
+fx/dg
+  rotate: false
+  xy: 313, 127
+  size: 87, 110
+  orig: 128, 128
+  offset: 32, 10
+  index: -1
+fx/dg2
+  rotate: false
+  xy: 2, 38
+  size: 128, 108
+  orig: 128, 128
+  offset: 0, 10
+  index: -1
+fx/dg3
+  rotate: false
+  xy: 2, 285
+  size: 239, 227
+  orig: 256, 256
+  offset: 17, 6
+  index: -1
+fx/dg4
+  rotate: false
+  xy: 132, 15
+  size: 127, 208
+  orig: 256, 256
+  offset: 13, 25
+  index: -1
+fx/dl
+  rotate: false
+  xy: 237, 600
+  size: 236, 120
+  orig: 256, 256
+  offset: 0, 76
+  index: -1
+fx/g1
+  rotate: false
+  xy: 2, 167
+  size: 116, 116
+  orig: 128, 128
+  offset: 6, 6
+  index: -1
+fx/g3
+  rotate: false
+  xy: 2, 514
+  size: 233, 512
+  orig: 256, 512
+  offset: 12, 0
+  index: -1
+fx/gc1
+  rotate: false
+  xy: 237, 788
+  size: 221, 238
+  orig: 256, 256
+  offset: 18, 12
+  index: -1
+fx/rs_01
+  rotate: false
+  xy: 344, 105
+  size: 41, 20
+  orig: 150, 150
+  offset: 72, 104
+  index: -1
+fx/rs_03
+  rotate: false
+  xy: 237, 523
+  size: 87, 75
+  orig: 150, 150
+  offset: 20, 49
+  index: -1
+fx/rs_05
+  rotate: false
+  xy: 243, 330
+  size: 74, 88
+  orig: 150, 150
+  offset: 22, 35
+  index: -1
+fx/rs_07
+  rotate: false
+  xy: 466, 388
+  size: 51, 88
+  orig: 150, 150
+  offset: 22, 33
+  index: -1
+fx/rs_09
+  rotate: false
+  xy: 282, 91
+  size: 25, 55
+  orig: 150, 150
+  offset: 27, 39
+  index: -1

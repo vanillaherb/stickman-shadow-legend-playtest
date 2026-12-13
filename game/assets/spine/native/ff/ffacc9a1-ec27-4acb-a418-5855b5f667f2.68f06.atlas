@@ -1,0 +1,132 @@
+
+skeleton.png
+size: 369,881
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+cb
+  rotate: false
+  xy: 125, 2
+  size: 230, 139
+  orig: 230, 140
+  offset: 0, 1
+  index: -1
+images/h (1)
+  rotate: false
+  xy: 117, 663
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+images/h (10)
+  rotate: false
+  xy: 2, 273
+  size: 115, 128
+  orig: 128, 128
+  offset: 7, 0
+  index: -1
+images/h (11)
+  rotate: false
+  xy: 119, 273
+  size: 120, 128
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+images/h (12)
+  rotate: false
+  xy: 241, 273
+  size: 116, 128
+  orig: 128, 128
+  offset: 6, 0
+  index: -1
+images/h (13)
+  rotate: false
+  xy: 2, 143
+  size: 119, 128
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+images/h (14)
+  rotate: false
+  xy: 123, 143
+  size: 122, 128
+  orig: 128, 128
+  offset: 2, 0
+  index: -1
+images/h (15)
+  rotate: false
+  xy: 247, 143
+  size: 120, 128
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+images/h (16)
+  rotate: false
+  xy: 2, 13
+  size: 121, 128
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+images/h (2)
+  rotate: false
+  xy: 247, 663
+  size: 120, 128
+  orig: 128, 128
+  offset: 2, 0
+  index: -1
+images/h (3)
+  rotate: false
+  xy: 117, 533
+  size: 120, 128
+  orig: 128, 128
+  offset: 4, 0
+  index: -1
+images/h (4)
+  rotate: false
+  xy: 2, 664
+  size: 113, 127
+  orig: 128, 128
+  offset: 6, 0
+  index: -1
+images/h (5)
+  rotate: false
+  xy: 2, 534
+  size: 113, 128
+  orig: 128, 128
+  offset: 7, 0
+  index: -1
+images/h (6)
+  rotate: false
+  xy: 239, 533
+  size: 117, 128
+  orig: 128, 128
+  offset: 7, 0
+  index: -1
+images/h (7)
+  rotate: false
+  xy: 117, 403
+  size: 115, 128
+  orig: 128, 128
+  offset: 9, 0
+  index: -1
+images/h (8)
+  rotate: false
+  xy: 234, 403
+  size: 120, 128
+  orig: 128, 128
+  offset: 6, 0
+  index: -1
+images/h (9)
+  rotate: false
+  xy: 2, 404
+  size: 113, 128
+  orig: 128, 128
+  offset: 10, 0
+  index: -1
+s
+  rotate: false
+  xy: 2, 793
+  size: 356, 86
+  orig: 356, 86
+  offset: 0, 0
+  index: -1

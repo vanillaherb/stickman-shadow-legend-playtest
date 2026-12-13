@@ -1,0 +1,146 @@
+
+skeleton.png
+size: 208,1020
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_05
+  rotate: false
+  xy: 106, 658
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bg_07
+  rotate: false
+  xy: 106, 556
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bg_09
+  rotate: false
+  xy: 2, 554
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bg_11
+  rotate: false
+  xy: 104, 454
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bg_13
+  rotate: false
+  xy: 2, 452
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bg_15
+  rotate: false
+  xy: 104, 352
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+bg_17
+  rotate: false
+  xy: 2, 350
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+g1
+  rotate: false
+  xy: 132, 824
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+g2
+  rotate: false
+  xy: 2, 890
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+g3
+  rotate: false
+  xy: 2, 760
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+g4
+  rotate: false
+  xy: 132, 890
+  size: 64, 128
+  orig: 64, 128
+  offset: 0, 0
+  index: -1
+g5
+  rotate: false
+  xy: 2, 656
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+gq_000
+  rotate: false
+  xy: 104, 265
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_001
+  rotate: false
+  xy: 2, 263
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_002
+  rotate: false
+  xy: 89, 178
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_003
+  rotate: false
+  xy: 2, 176
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_004
+  rotate: false
+  xy: 89, 91
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_005
+  rotate: false
+  xy: 2, 89
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_006
+  rotate: false
+  xy: 89, 4
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1
+gq_007
+  rotate: false
+  xy: 2, 2
+  size: 85, 85
+  orig: 85, 85
+  offset: 0, 0
+  index: -1

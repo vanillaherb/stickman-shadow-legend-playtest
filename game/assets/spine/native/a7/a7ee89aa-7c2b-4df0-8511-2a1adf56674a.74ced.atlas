@@ -1,0 +1,48 @@
+
+skeleton.png
+size: 77,262
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dun
+  rotate: false
+  xy: 29, 66
+  size: 40, 47
+  orig: 55, 63
+  offset: 7, 7
+  index: -1
+fapao
+  rotate: false
+  xy: 2, 186
+  size: 71, 74
+  orig: 79, 80
+  offset: 5, 3
+  index: -1
+fazang
+  rotate: false
+  xy: 29, 2
+  size: 21, 62
+  orig: 21, 63
+  offset: 0, 0
+  index: -1
+jian
+  rotate: false
+  xy: 2, 15
+  size: 25, 98
+  orig: 25, 101
+  offset: 0, 1
+  index: -1
+jiantou_00
+  rotate: false
+  xy: 52, 17
+  size: 23, 47
+  orig: 24, 53
+  offset: 1, 3
+  index: -1
+x
+  rotate: false
+  xy: 2, 115
+  size: 71, 69
+  orig: 84, 83
+  offset: 5, 8
+  index: -1

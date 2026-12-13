@@ -1,0 +1,62 @@
+
+guai4yuanchengbing.png
+size: 138,317
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dabi
+  rotate: false
+  xy: 116, 29
+  size: 20, 42
+  orig: 24, 46
+  offset: 2, 2
+  index: -1
+fazhang
+  rotate: false
+  xy: 96, 141
+  size: 34, 174
+  orig: 38, 178
+  offset: 2, 2
+  index: -1
+fx/d
+  rotate: false
+  xy: 2, 96
+  size: 86, 93
+  orig: 128, 128
+  offset: 13, 18
+  index: -1
+jiao
+  rotate: false
+  xy: 71, 46
+  size: 43, 25
+  orig: 47, 29
+  offset: 2, 2
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 191
+  size: 92, 124
+  orig: 92, 124
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 2, 2
+  size: 67, 92
+  orig: 71, 96
+  offset: 2, 2
+  index: -1
+xiaobi
+  rotate: false
+  xy: 71, 2
+  size: 19, 42
+  orig: 23, 46
+  offset: 2, 2
+  index: -1
+xiuzi
+  rotate: false
+  xy: 90, 73
+  size: 46, 66
+  orig: 46, 66
+  offset: 0, 0
+  index: -1

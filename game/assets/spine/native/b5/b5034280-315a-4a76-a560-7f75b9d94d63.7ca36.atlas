@@ -1,0 +1,83 @@
+
+fangyuta.png
+size: 260,732
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+T
+  rotate: false
+  xy: 2, 230
+  size: 256, 500
+  orig: 260, 504
+  offset: 2, 2
+  index: -1
+T_1
+  rotate: false
+  xy: 2, 112
+  size: 116, 116
+  orig: 126, 126
+  offset: 5, 5
+  index: -1
+bz_000
+  rotate: false
+  xy: 2, 21
+  size: 30, 28
+  orig: 77, 77
+  offset: 25, 25
+  index: -1
+bz_002
+  rotate: false
+  xy: 131, 2
+  size: 54, 51
+  orig: 77, 77
+  offset: 12, 12
+  index: -1
+bz_003
+  rotate: false
+  xy: 69, 54
+  size: 60, 56
+  orig: 77, 77
+  offset: 8, 12
+  index: -1
+bz_004
+  rotate: false
+  xy: 69, 2
+  size: 51, 50
+  orig: 77, 77
+  offset: 15, 14
+  index: -1
+bz_005
+  rotate: false
+  xy: 194, 5
+  size: 55, 51
+  orig: 77, 77
+  offset: 15, 14
+  index: -1
+bz_006
+  rotate: false
+  xy: 194, 58
+  size: 56, 52
+  orig: 77, 77
+  offset: 12, 13
+  index: -1
+bz_007
+  rotate: false
+  xy: 131, 55
+  size: 61, 55
+  orig: 77, 77
+  offset: 10, 13
+  index: -1
+bz_008
+  rotate: false
+  xy: 2, 51
+  size: 65, 59
+  orig: 77, 77
+  offset: 7, 11
+  index: -1
+player
+  rotate: false
+  xy: 120, 112
+  size: 115, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1

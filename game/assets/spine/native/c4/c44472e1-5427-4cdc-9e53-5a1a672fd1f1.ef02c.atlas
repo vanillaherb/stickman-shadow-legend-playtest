@@ -1,0 +1,69 @@
+
+guai2jinzhanbing.png
+size: 167,272
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dabi
+  rotate: false
+  xy: 145, 182
+  size: 19, 43
+  orig: 23, 47
+  offset: 2, 2
+  index: -1
+fx/1
+  rotate: false
+  xy: 50, 155
+  size: 93, 115
+  orig: 128, 128
+  offset: 31, 6
+  index: -1
+jianjia
+  rotate: false
+  xy: 50, 112
+  size: 65, 41
+  orig: 69, 45
+  offset: 2, 2
+  index: -1
+shneti
+  rotate: false
+  xy: 71, 2
+  size: 90, 108
+  orig: 90, 108
+  offset: 0, 0
+  index: -1
+tou
+  rotate: false
+  xy: 2, 31
+  size: 67, 74
+  orig: 71, 78
+  offset: 2, 2
+  index: -1
+wuqi
+  rotate: false
+  xy: 2, 107
+  size: 46, 163
+  orig: 50, 167
+  offset: 2, 2
+  index: -1
+xiaobi
+  rotate: false
+  xy: 145, 227
+  size: 20, 43
+  orig: 24, 47
+  offset: 2, 2
+  index: -1
+xiaobijia
+  rotate: false
+  xy: 117, 129
+  size: 37, 24
+  orig: 41, 28
+  offset: 2, 2
+  index: -1
+xie
+  rotate: false
+  xy: 2, 4
+  size: 45, 25
+  orig: 49, 29
+  offset: 2, 2
+  index: -1

@@ -1,0 +1,90 @@
+
+zhenji.png
+size: 191,473
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 166, 103
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+DBJ
+  rotate: false
+  xy: 154, 83
+  size: 32, 18
+  orig: 36, 22
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 92, 93
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+QZ
+  rotate: false
+  xy: 2, 280
+  size: 181, 191
+  orig: 181, 191
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 117, 134
+  size: 47, 144
+  orig: 47, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 2, 4
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 2, 68
+  size: 88, 103
+  orig: 92, 107
+  offset: 2, 2
+  index: -1
+WB
+  rotate: false
+  xy: 2, 173
+  size: 113, 105
+  orig: 114, 106
+  offset: 1, 1
+  index: -1
+XB
+  rotate: false
+  xy: 166, 187
+  size: 23, 91
+  orig: 27, 95
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 66, 2
+  size: 38, 64
+  orig: 42, 68
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 113, 27
+  size: 39, 105
+  orig: 39, 105
+  offset: 0, 0
+  index: -1
+YJ
+  rotate: false
+  xy: 92, 77
+  size: 19, 14
+  orig: 23, 19
+  offset: 2, 2
+  index: -1

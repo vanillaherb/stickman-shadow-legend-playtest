@@ -1,0 +1,97 @@
+
+sunshangxiang.png
+size: 286,337
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BZ
+  rotate: false
+  xy: 215, 24
+  size: 39, 180
+  orig: 40, 180
+  offset: 0, 0
+  index: -1
+DB
+  rotate: false
+  xy: 256, 122
+  size: 23, 82
+  orig: 23, 82
+  offset: 0, 0
+  index: -1
+DT
+  rotate: false
+  xy: 66, 52
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 66, 52
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+QZ
+  rotate: false
+  xy: 2, 132
+  size: 84, 72
+  orig: 84, 73
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 166, 62
+  size: 47, 142
+  orig: 47, 144
+  offset: 0, 1
+  index: -1
+T
+  rotate: false
+  xy: 2, 68
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 88, 126
+  size: 76, 78
+  orig: 80, 82
+  offset: 2, 2
+  index: -1
+WQ
+  rotate: false
+  xy: 2, 206
+  size: 282, 129
+  orig: 286, 133
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 127, 53
+  size: 31, 71
+  orig: 35, 75
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 87, 21
+  size: 38, 103
+  orig: 39, 105
+  offset: 0, 1
+  index: -1
+YF
+  rotate: false
+  xy: 2, 2
+  size: 51, 64
+  orig: 53, 73
+  offset: 1, 8
+  index: -1
+YJ
+  rotate: false
+  xy: 256, 106
+  size: 19, 14
+  orig: 23, 19
+  offset: 2, 2
+  index: -1

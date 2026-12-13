@@ -1,0 +1,167 @@
+
+makeboluo.png
+size: 739,268
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 685, 102
+  size: 27, 86
+  orig: 27, 86
+  offset: 0, 0
+  index: -1
+DBJ
+  rotate: false
+  xy: 522, 102
+  size: 47, 88
+  orig: 47, 88
+  offset: 0, 0
+  index: -1
+DT
+  rotate: false
+  xy: 714, 106
+  size: 23, 82
+  orig: 23, 82
+  offset: 0, 0
+  index: -1
+JJ
+  rotate: false
+  xy: 392, 24
+  size: 75, 73
+  orig: 75, 73
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 651, 17
+  size: 32, 144
+  orig: 32, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 469, 31
+  size: 66, 66
+  orig: 66, 66
+  offset: 0, 0
+  index: -1
+TF
+  rotate: false
+  xy: 392, 99
+  size: 128, 91
+  orig: 128, 91
+  offset: 0, 0
+  index: -1
+WQ
+  rotate: false
+  xy: 392, 192
+  size: 168, 74
+  orig: 168, 74
+  offset: 0, 0
+  index: -1
+XB
+  rotate: false
+  xy: 685, 14
+  size: 27, 86
+  orig: 27, 86
+  offset: 0, 0
+  index: -1
+XBJ
+  rotate: false
+  xy: 682, 190
+  size: 41, 76
+  orig: 41, 76
+  offset: 0, 0
+  index: -1
+XT
+  rotate: false
+  xy: 637, 163
+  size: 43, 103
+  orig: 43, 103
+  offset: 0, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 537, 3
+  size: 52, 97
+  orig: 52, 97
+  offset: 0, 0
+  index: -1
+YF
+  rotate: false
+  xy: 591, 23
+  size: 58, 113
+  orig: 58, 113
+  offset: 0, 0
+  index: -1
+YJ
+  rotate: false
+  xy: 500, 10
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+fx/g1
+  rotate: false
+  xy: 2, 138
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g2
+  rotate: false
+  xy: 2, 8
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g3
+  rotate: false
+  xy: 571, 138
+  size: 64, 128
+  orig: 64, 128
+  offset: 0, 0
+  index: -1
+fx/g4
+  rotate: false
+  xy: 132, 138
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g5
+  rotate: false
+  xy: 132, 8
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/huoqiang0001
+  rotate: false
+  xy: 392, 2
+  size: 52, 20
+  orig: 52, 20
+  offset: 0, 0
+  index: -1
+fx/huoqiang0002
+  rotate: false
+  xy: 446, 2
+  size: 52, 20
+  orig: 52, 20
+  offset: 0, 0
+  index: -1
+fx/xg
+  rotate: false
+  xy: 262, 138
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/xg2
+  rotate: false
+  xy: 262, 8
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

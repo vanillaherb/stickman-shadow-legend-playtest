@@ -1,0 +1,223 @@
+
+guai3paoche.png
+size: 1533,550
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fx/1_00
+  rotate: false
+  xy: 1436, 429
+  size: 89, 119
+  orig: 500, 250
+  offset: 202, 13
+  index: -1
+Fx/1_01
+  rotate: false
+  xy: 1434, 308
+  size: 89, 119
+  orig: 500, 250
+  offset: 202, 13
+  index: -1
+Fx/1_02
+  rotate: false
+  xy: 1239, 223
+  size: 139, 162
+  orig: 500, 250
+  offset: 175, 15
+  index: -1
+Fx/1_03
+  rotate: false
+  xy: 1137, 29
+  size: 150, 170
+  orig: 500, 250
+  offset: 171, 21
+  index: -1
+Fx/1_04
+  rotate: false
+  xy: 1075, 201
+  size: 162, 182
+  orig: 500, 250
+  offset: 166, 26
+  index: -1
+Fx/1_05
+  rotate: false
+  xy: 907, 200
+  size: 166, 183
+  orig: 500, 250
+  offset: 164, 32
+  index: -1
+Fx/1_06
+  rotate: false
+  xy: 969, 15
+  size: 166, 183
+  orig: 500, 250
+  offset: 164, 32
+  index: -1
+Fx/1_07
+  rotate: false
+  xy: 736, 182
+  size: 169, 185
+  orig: 500, 250
+  offset: 162, 38
+  index: -1
+Fx/1_08
+  rotate: false
+  xy: 560, 182
+  size: 174, 185
+  orig: 500, 250
+  offset: 160, 42
+  index: -1
+Fx/1_09
+  rotate: false
+  xy: 378, 179
+  size: 180, 185
+  orig: 500, 250
+  offset: 157, 46
+  index: -1
+Fx/1_10
+  rotate: false
+  xy: 191, 366
+  size: 182, 182
+  orig: 500, 250
+  offset: 156, 51
+  index: -1
+Fx/1_11
+  rotate: false
+  xy: 375, 366
+  size: 182, 182
+  orig: 500, 250
+  offset: 156, 51
+  index: -1
+Fx/1_12
+  rotate: false
+  xy: 559, 369
+  size: 185, 179
+  orig: 500, 250
+  offset: 154, 56
+  index: -1
+Fx/1_13
+  rotate: false
+  xy: 2, 184
+  size: 186, 180
+  orig: 500, 250
+  offset: 153, 59
+  index: -1
+Fx/1_14
+  rotate: false
+  xy: 2, 366
+  size: 187, 182
+  orig: 500, 250
+  offset: 152, 62
+  index: -1
+Fx/1_15
+  rotate: false
+  xy: 2, 2
+  size: 186, 180
+  orig: 500, 250
+  offset: 152, 65
+  index: -1
+Fx/1_16
+  rotate: false
+  xy: 190, 184
+  size: 186, 180
+  orig: 500, 250
+  offset: 152, 65
+  index: -1
+Fx/1_17
+  rotate: false
+  xy: 190, 3
+  size: 186, 179
+  orig: 500, 250
+  offset: 151, 66
+  index: -1
+Fx/1_18
+  rotate: false
+  xy: 378, 10
+  size: 181, 167
+  orig: 500, 250
+  offset: 151, 78
+  index: -1
+Fx/1_19
+  rotate: false
+  xy: 790, 15
+  size: 177, 165
+  orig: 500, 250
+  offset: 151, 80
+  index: -1
+Fx/1_20
+  rotate: false
+  xy: 746, 385
+  size: 172, 163
+  orig: 500, 250
+  offset: 152, 82
+  index: -1
+Fx/1_21
+  rotate: false
+  xy: 920, 385
+  size: 172, 163
+  orig: 500, 250
+  offset: 152, 82
+  index: -1
+Fx/1_22
+  rotate: false
+  xy: 1094, 387
+  size: 170, 161
+  orig: 500, 250
+  offset: 152, 84
+  index: -1
+Fx/1_23
+  rotate: false
+  xy: 1266, 438
+  size: 168, 110
+  orig: 500, 250
+  offset: 153, 135
+  index: -1
+Fx/1_24
+  rotate: false
+  xy: 1289, 116
+  size: 161, 105
+  orig: 500, 250
+  offset: 155, 140
+  index: -1
+Fx/1_25
+  rotate: false
+  xy: 1380, 224
+  size: 141, 82
+  orig: 500, 250
+  offset: 160, 163
+  index: -1
+cheshen
+  rotate: false
+  xy: 561, 50
+  size: 227, 130
+  orig: 258, 130
+  offset: 0, 0
+  index: -1
+daluntai
+  rotate: false
+  xy: 1468, 66
+  size: 63, 63
+  orig: 65, 65
+  offset: 1, 1
+  index: -1
+jiashiyuan
+  rotate: false
+  xy: 1452, 131
+  size: 75, 91
+  orig: 75, 91
+  offset: 0, 0
+  index: -1
+pao
+  rotate: false
+  xy: 1289, 36
+  size: 177, 78
+  orig: 177, 78
+  offset: 0, 0
+  index: -1
+xiaoluntai
+  rotate: false
+  xy: 1380, 383
+  size: 52, 53
+  orig: 54, 55
+  offset: 1, 1
+  index: -1

@@ -1,0 +1,160 @@
+
+houyi.png
+size: 713,516
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 296, 18
+  size: 27, 86
+  orig: 27, 86
+  offset: 0, 0
+  index: -1
+DT
+  rotate: false
+  xy: 660, 25
+  size: 23, 82
+  orig: 23, 82
+  offset: 0, 0
+  index: -1
+JJ
+  rotate: false
+  xy: 136, 43
+  size: 90, 61
+  orig: 90, 61
+  offset: 0, 0
+  index: -1
+QD
+  rotate: false
+  xy: 593, 26
+  size: 65, 181
+  orig: 65, 181
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 612, 262
+  size: 32, 144
+  orig: 32, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 228, 38
+  size: 66, 66
+  orig: 66, 66
+  offset: 0, 0
+  index: -1
+TF
+  rotate: false
+  xy: 525, 209
+  size: 85, 175
+  orig: 85, 175
+  offset: 0, 0
+  index: -1
+TFH
+  rotate: false
+  xy: 656, 385
+  size: 50, 129
+  orig: 50, 129
+  offset: 0, 0
+  index: -1
+WQ
+  rotate: false
+  xy: 326, 45
+  size: 183, 317
+  orig: 183, 317
+  offset: 0, 0
+  index: -1
+X
+  rotate: false
+  xy: 511, 108
+  size: 12, 276
+  orig: 12, 276
+  offset: 0, 0
+  index: -1
+XB
+  rotate: false
+  xy: 660, 192
+  size: 27, 86
+  orig: 27, 86
+  offset: 0, 0
+  index: -1
+XBJ
+  rotate: false
+  xy: 660, 109
+  size: 35, 81
+  orig: 35, 81
+  offset: 0, 0
+  index: -1
+XT
+  rotate: false
+  xy: 646, 280
+  size: 43, 103
+  orig: 43, 103
+  offset: 0, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 600, 408
+  size: 54, 106
+  orig: 54, 106
+  offset: 0, 0
+  index: -1
+YD
+  rotate: false
+  xy: 68, 15
+  size: 66, 89
+  orig: 66, 89
+  offset: 0, 0
+  index: -1
+YJ
+  rotate: false
+  xy: 470, 365
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+ZDJ
+  rotate: false
+  xy: 691, 291
+  size: 20, 92
+  orig: 20, 92
+  offset: 0, 0
+  index: -1
+ZS
+  rotate: false
+  xy: 525, 54
+  size: 66, 153
+  orig: 66, 153
+  offset: 0, 0
+  index: -1
+fx/g2
+  rotate: false
+  xy: 470, 386
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/gc1
+  rotate: false
+  xy: 68, 106
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+gongjian
+  rotate: false
+  xy: 68, 364
+  size: 400, 150
+  orig: 400, 150
+  offset: 0, 0
+  index: -1
+guangxiao
+  rotate: false
+  xy: 2, 2
+  size: 64, 512
+  orig: 64, 512
+  offset: 0, 0
+  index: -1

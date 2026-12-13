@@ -1,0 +1,146 @@
+
+sunbin.png
+size: 348,522
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CB
+  rotate: false
+  xy: 2, 342
+  size: 224, 178
+  orig: 229, 182
+  offset: 2, 2
+  index: -1
+CC
+  rotate: false
+  xy: 285, 25
+  size: 32, 43
+  orig: 36, 47
+  offset: 2, 2
+  index: -1
+CZ
+  rotate: false
+  xy: 303, 437
+  size: 28, 55
+  orig: 32, 59
+  offset: 2, 2
+  index: -1
+DB
+  rotate: false
+  xy: 306, 97
+  size: 19, 54
+  orig: 23, 58
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 285, 70
+  size: 19, 59
+  orig: 23, 63
+  offset: 2, 2
+  index: -1
+JJ
+  rotate: false
+  xy: 291, 214
+  size: 48, 38
+  orig: 52, 42
+  offset: 2, 2
+  index: -1
+ST
+  rotate: false
+  xy: 255, 38
+  size: 28, 91
+  orig: 28, 91
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 228, 346
+  size: 61, 61
+  orig: 65, 65
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 228, 409
+  size: 73, 83
+  orig: 77, 87
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 289, 153
+  size: 19, 58
+  orig: 23, 62
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 310, 163
+  size: 33, 49
+  orig: 37, 53
+  offset: 2, 2
+  index: -1
+XTJ
+  rotate: false
+  xy: 291, 254
+  size: 44, 69
+  orig: 44, 69
+  offset: 0, 0
+  index: -1
+YF
+  rotate: false
+  xy: 291, 325
+  size: 52, 82
+  orig: 52, 82
+  offset: 0, 0
+  index: -1
+YJ
+  rotate: false
+  xy: 303, 421
+  size: 11, 14
+  orig: 15, 18
+  offset: 2, 2
+  index: -1
+fx/fz2
+  rotate: false
+  xy: 132, 8
+  size: 121, 121
+  orig: 128, 128
+  offset: 4, 3
+  index: -1
+fx/g1
+  rotate: false
+  xy: 163, 213
+  size: 126, 127
+  orig: 128, 128
+  offset: 2, 0
+  index: -1
+fx/g2
+  rotate: false
+  xy: 228, 494
+  size: 118, 26
+  orig: 128, 28
+  offset: 2, 1
+  index: -1
+fx/q1
+  rotate: false
+  xy: 2, 132
+  size: 159, 208
+  orig: 232, 232
+  offset: 0, 0
+  index: -1
+fx/q2
+  rotate: false
+  xy: 163, 131
+  size: 124, 80
+  orig: 128, 128
+  offset: 2, 45
+  index: -1
+fx/z
+  rotate: false
+  xy: 2, 2
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

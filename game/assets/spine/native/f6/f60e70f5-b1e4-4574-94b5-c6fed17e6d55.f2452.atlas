@@ -1,0 +1,118 @@
+
+caiwenji.png
+size: 601,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CG
+  rotate: false
+  xy: 102, 70
+  size: 126, 126
+  orig: 126, 126
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 542, 287
+  size: 39, 91
+  orig: 39, 91
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 230, 131
+  size: 65, 65
+  orig: 65, 65
+  offset: 0, 0
+  index: -1
+TF
+  rotate: false
+  xy: 230, 2
+  size: 85, 118
+  orig: 85, 118
+  offset: 0, 0
+  index: -1
+WG
+  rotate: false
+  xy: 542, 380
+  size: 50, 130
+  orig: 50, 130
+  offset: 0, 0
+  index: -1
+YJ
+  rotate: false
+  xy: 583, 360
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+YZ
+  rotate: false
+  xy: 2, 198
+  size: 304, 312
+  orig: 304, 312
+  offset: 0, 0
+  index: -1
+fx/g1
+  rotate: false
+  xy: 341, 147
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g2
+  rotate: false
+  xy: 341, 17
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/sg4
+  rotate: false
+  xy: 341, 17
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g3
+  rotate: false
+  xy: 471, 147
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g4
+  rotate: false
+  xy: 68, 68
+  size: 32, 128
+  orig: 32, 128
+  offset: 0, 0
+  index: -1
+fx/g5
+  rotate: false
+  xy: 2, 68
+  size: 64, 128
+  orig: 64, 128
+  offset: 0, 0
+  index: -1
+fx/sg1
+  rotate: false
+  xy: 471, 17
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/sg2
+  rotate: false
+  xy: 308, 122
+  size: 31, 153
+  orig: 31, 153
+  offset: 0, 0
+  index: -1
+fx/sg3
+  rotate: false
+  xy: 308, 277
+  size: 232, 233
+  orig: 232, 233
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+chest.png
+size: 333,474
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DrawingLight5
+  rotate: false
+  xy: 204, 361
+  size: 127, 111
+  orig: 128, 134
+  offset: 0, 6
+  index: -1
+g2
+  rotate: false
+  xy: 2, 12
+  size: 110, 91
+  orig: 125, 125
+  offset: 9, 23
+  index: -1
+g3
+  rotate: false
+  xy: 204, 313
+  size: 45, 46
+  orig: 64, 64
+  offset: 10, 9
+  index: -1
+gaizi
+  rotate: false
+  xy: 190, 143
+  size: 138, 141
+  orig: 142, 143
+  offset: 2, 2
+  index: -1
+gaizi_01
+  rotate: false
+  xy: 251, 317
+  size: 42, 42
+  orig: 42, 42
+  offset: 0, 0
+  index: -1
+gc
+  rotate: false
+  xy: 2, 105
+  size: 186, 179
+  orig: 205, 205
+  offset: 6, 21
+  index: -1
+xiangzi
+  rotate: false
+  xy: 2, 286
+  size: 200, 186
+  orig: 203, 190
+  offset: 2, 2
+  index: -1
+xiangzig
+  rotate: false
+  xy: 190, 2
+  size: 114, 139
+  orig: 130, 150
+  offset: 11, 6
+  index: -1

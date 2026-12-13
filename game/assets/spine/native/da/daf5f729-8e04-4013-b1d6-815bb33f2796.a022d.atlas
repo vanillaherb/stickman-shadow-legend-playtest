@@ -1,0 +1,118 @@
+
+luban.png
+size: 511,267
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 469, 145
+  size: 27, 57
+  orig: 27, 57
+  offset: 0, 0
+  index: -1
+DP
+  rotate: false
+  xy: 2, 150
+  size: 247, 115
+  orig: 247, 115
+  offset: 0, 0
+  index: -1
+DT
+  rotate: false
+  xy: 354, 4
+  size: 27, 58
+  orig: 27, 58
+  offset: 0, 0
+  index: -1
+SB
+  rotate: false
+  xy: 380, 77
+  size: 53, 103
+  orig: 53, 103
+  offset: 0, 0
+  index: -1
+SQ
+  rotate: false
+  xy: 251, 182
+  size: 136, 83
+  orig: 136, 83
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 435, 89
+  size: 32, 91
+  orig: 32, 91
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 443, 21
+  size: 66, 66
+  orig: 66, 66
+  offset: 0, 0
+  index: -1
+TF
+  rotate: false
+  xy: 389, 182
+  size: 77, 83
+  orig: 77, 83
+  offset: 0, 0
+  index: -1
+X
+  rotate: false
+  xy: 383, 5
+  size: 58, 70
+  orig: 58, 70
+  offset: 0, 0
+  index: -1
+XB
+  rotate: false
+  xy: 468, 204
+  size: 27, 61
+  orig: 27, 61
+  offset: 0, 0
+  index: -1
+XBJ
+  rotate: false
+  xy: 262, 7
+  size: 45, 55
+  orig: 45, 55
+  offset: 0, 0
+  index: -1
+XT
+  rotate: false
+  xy: 309, 2
+  size: 43, 60
+  orig: 43, 60
+  offset: 0, 0
+  index: -1
+YJ
+  rotate: false
+  xy: 2, 2
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+fx/G1
+  rotate: false
+  xy: 132, 20
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/G2
+  rotate: false
+  xy: 262, 64
+  size: 116, 116
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+fx/G3
+  rotate: false
+  xy: 2, 20
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1

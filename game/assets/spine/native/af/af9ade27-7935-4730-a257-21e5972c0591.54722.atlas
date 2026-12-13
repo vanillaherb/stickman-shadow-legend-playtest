@@ -1,0 +1,209 @@
+
+huamulan.png
+size: 397,984
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 287, 334
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 312, 338
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+DTJ
+  rotate: false
+  xy: 236, 320
+  size: 28, 46
+  orig: 32, 50
+  offset: 2, 2
+  index: -1
+JJ
+  rotate: false
+  xy: 333, 443
+  size: 62, 78
+  orig: 66, 82
+  offset: 2, 2
+  index: -1
+QZ
+  rotate: false
+  xy: 333, 338
+  size: 54, 39
+  orig: 54, 39
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 292, 525
+  size: 47, 144
+  orig: 47, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 333, 379
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF_0
+  rotate: false
+  xy: 312, 253
+  size: 74, 83
+  orig: 78, 87
+  offset: 2, 2
+  index: -1
+TF_1
+  rotate: false
+  xy: 183, 522
+  size: 107, 147
+  orig: 108, 147
+  offset: 0, 0
+  index: -1
+WQ
+  rotate: false
+  xy: 353, 630
+  size: 39, 190
+  orig: 43, 194
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 252, 429
+  size: 23, 91
+  orig: 27, 95
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 252, 368
+  size: 33, 59
+  orig: 37, 63
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 341, 523
+  size: 39, 105
+  orig: 39, 105
+  offset: 0, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 292, 418
+  size: 39, 105
+  orig: 39, 105
+  offset: 0, 0
+  index: -1
+YB
+  rotate: false
+  xy: 183, 377
+  size: 67, 143
+  orig: 68, 143
+  offset: 0, 0
+  index: -1
+YD
+  rotate: false
+  xy: 266, 311
+  size: 41, 21
+  orig: 45, 25
+  offset: 2, 2
+  index: -1
+YF
+  rotate: false
+  xy: 181, 345
+  size: 53, 30
+  orig: 57, 34
+  offset: 2, 2
+  index: -1
+YJ
+  rotate: false
+  xy: 266, 352
+  size: 19, 14
+  orig: 23, 19
+  offset: 2, 2
+  index: -1
+fx/dg
+  rotate: false
+  xy: 301, 141
+  size: 87, 110
+  orig: 128, 128
+  offset: 32, 10
+  index: -1
+fx/dg0
+  rotate: false
+  xy: 2, 2
+  size: 124, 67
+  orig: 128, 128
+  offset: 0, 61
+  index: -1
+fx/dg_00
+  rotate: false
+  xy: 2, 504
+  size: 179, 165
+  orig: 200, 200
+  offset: 8, 10
+  index: -1
+fx/dg_01
+  rotate: false
+  xy: 2, 339
+  size: 177, 163
+  orig: 200, 200
+  offset: 11, 10
+  index: -1
+fx/dg_02
+  rotate: false
+  xy: 2, 192
+  size: 174, 145
+  orig: 200, 200
+  offset: 14, 11
+  index: -1
+fx/dg_03
+  rotate: false
+  xy: 2, 71
+  size: 172, 119
+  orig: 200, 200
+  offset: 15, 15
+  index: -1
+fx/dg_04
+  rotate: false
+  xy: 176, 28
+  size: 174, 111
+  orig: 200, 200
+  offset: 14, 17
+  index: -1
+fx/dg_05
+  rotate: false
+  xy: 178, 202
+  size: 121, 107
+  orig: 200, 200
+  offset: 66, 19
+  index: -1
+fx/twg
+  rotate: false
+  xy: 178, 157
+  size: 114, 43
+  orig: 153, 49
+  offset: 34, 2
+  index: -1
+fx/xt_00001
+  rotate: false
+  xy: 2, 822
+  size: 380, 160
+  orig: 398, 256
+  offset: 0, 51
+  index: -1
+fx/xt_00002
+  rotate: false
+  xy: 2, 671
+  size: 349, 149
+  orig: 398, 256
+  offset: 26, 51
+  index: -1

@@ -1,0 +1,20 @@
+
+bd.png
+size: 233,357
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bd_00
+  rotate: false
+  xy: 2, 2
+  size: 122, 119
+  orig: 180, 180
+  offset: 28, 31
+  index: -1
+yw
+  rotate: false
+  xy: 2, 123
+  size: 229, 232
+  orig: 232, 232
+  offset: 3, 0
+  index: -1

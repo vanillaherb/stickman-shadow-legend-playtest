@@ -1,0 +1,132 @@
+
+wangzhaojun.png
+size: 270,505
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 240, 328
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+DBJ
+  rotate: false
+  xy: 200, 2
+  size: 31, 27
+  orig: 35, 31
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 240, 248
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+HSJ
+  rotate: false
+  xy: 129, 153
+  size: 31, 70
+  orig: 35, 74
+  offset: 2, 2
+  index: -1
+HYJ
+  rotate: false
+  xy: 80, 21
+  size: 58, 56
+  orig: 62, 60
+  offset: 2, 2
+  index: -1
+QB1
+  rotate: false
+  xy: 164, 120
+  size: 104, 126
+  orig: 104, 126
+  offset: 0, 0
+  index: -1
+QB2
+  rotate: false
+  xy: 176, 317
+  size: 62, 186
+  orig: 62, 186
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 80, 79
+  size: 47, 144
+  orig: 47, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 164, 253
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 80, 332
+  size: 94, 171
+  orig: 118, 171
+  offset: 0, 0
+  index: -1
+WQ
+  rotate: false
+  xy: 2, 7
+  size: 76, 496
+  orig: 80, 500
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 240, 412
+  size: 23, 91
+  orig: 27, 95
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 129, 99
+  size: 28, 52
+  orig: 32, 56
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 159, 13
+  size: 39, 105
+  orig: 39, 105
+  offset: 0, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 200, 31
+  size: 43, 26
+  orig: 47, 31
+  offset: 2, 2
+  index: -1
+YF
+  rotate: false
+  xy: 200, 59
+  size: 44, 59
+  orig: 48, 63
+  offset: 2, 2
+  index: -1
+YJ
+  rotate: false
+  xy: 129, 83
+  size: 19, 14
+  orig: 23, 19
+  offset: 2, 2
+  index: -1
+YJM
+  rotate: false
+  xy: 80, 225
+  size: 82, 105
+  orig: 82, 105
+  offset: 0, 0
+  index: -1

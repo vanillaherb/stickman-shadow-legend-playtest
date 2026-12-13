@@ -1,0 +1,153 @@
+
+zhangliang.png
+size: 271,665
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 243, 581
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 242, 417
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+JJ
+  rotate: false
+  xy: 194, 180
+  size: 72, 78
+  orig: 76, 82
+  offset: 2, 2
+  index: -1
+PF
+  rotate: false
+  xy: 129, 384
+  size: 77, 162
+  orig: 77, 162
+  offset: 0, 0
+  index: -1
+S
+  rotate: false
+  xy: 208, 260
+  size: 46, 138
+  orig: 50, 142
+  offset: 2, 2
+  index: -1
+ST
+  rotate: false
+  xy: 208, 402
+  size: 32, 144
+  orig: 32, 144
+  offset: 0, 0
+  index: -1
+STJ
+  rotate: false
+  xy: 118, 234
+  size: 74, 148
+  orig: 74, 148
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 2, 21
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 169, 103
+  size: 84, 75
+  orig: 88, 79
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 243, 497
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 66, 10
+  size: 43, 73
+  orig: 47, 77
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 112, 33
+  size: 43, 103
+  orig: 43, 103
+  offset: 0, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 116, 138
+  size: 51, 94
+  orig: 55, 98
+  offset: 2, 2
+  index: -1
+YJ
+  rotate: false
+  xy: 242, 400
+  size: 22, 15
+  orig: 26, 19
+  offset: 2, 2
+  index: -1
+fx/g1
+  rotate: false
+  xy: 2, 538
+  size: 125, 125
+  orig: 128, 128
+  offset: 2, 1
+  index: -1
+fx/g2_000
+  rotate: false
+  xy: 2, 423
+  size: 113, 113
+  orig: 116, 116
+  offset: 1, 1
+  index: -1
+fx/g2_001
+  rotate: false
+  xy: 129, 548
+  size: 112, 115
+  orig: 116, 116
+  offset: 4, 1
+  index: -1
+fx/g2_002
+  rotate: false
+  xy: 2, 310
+  size: 114, 111
+  orig: 116, 116
+  offset: 0, 0
+  index: -1
+fx/g2_003
+  rotate: false
+  xy: 2, 197
+  size: 112, 111
+  orig: 116, 116
+  offset: 4, 0
+  index: -1
+fx/g5
+  rotate: false
+  xy: 2, 85
+  size: 108, 110
+  orig: 128, 128
+  offset: 10, 9
+  index: -1
+fx/xw
+  rotate: false
+  xy: 157, 2
+  size: 112, 99
+  orig: 128, 128
+  offset: 12, 11
+  index: -1

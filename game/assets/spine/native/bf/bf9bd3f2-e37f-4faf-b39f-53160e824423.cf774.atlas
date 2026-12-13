@@ -1,0 +1,125 @@
+
+guai1chaojibing.png
+size: 702,299
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dabi
+  rotate: false
+  xy: 518, 5
+  size: 31, 106
+  orig: 35, 110
+  offset: 2, 2
+  index: -1
+houdabi
+  rotate: false
+  xy: 518, 5
+  size: 31, 106
+  orig: 35, 110
+  offset: 2, 2
+  index: -1
+datui
+  rotate: false
+  xy: 677, 242
+  size: 23, 55
+  orig: 27, 59
+  offset: 2, 2
+  index: -1
+houdatui
+  rotate: false
+  xy: 677, 242
+  size: 23, 55
+  orig: 27, 59
+  offset: 2, 2
+  index: -1
+fx/f_00
+  rotate: false
+  xy: 2, 2
+  size: 218, 88
+  orig: 256, 128
+  offset: 25, 15
+  index: -1
+fx/f_02
+  rotate: false
+  xy: 186, 202
+  size: 218, 95
+  orig: 256, 128
+  offset: 24, 13
+  index: -1
+fx/f_04
+  rotate: false
+  xy: 186, 106
+  size: 217, 94
+  orig: 256, 128
+  offset: 24, 15
+  index: -1
+fx/f_06
+  rotate: false
+  xy: 406, 202
+  size: 196, 95
+  orig: 256, 128
+  offset: 24, 17
+  index: -1
+fx/f_08
+  rotate: false
+  xy: 405, 113
+  size: 154, 87
+  orig: 256, 128
+  offset: 24, 18
+  index: -1
+fx/f_10
+  rotate: false
+  xy: 551, 5
+  size: 141, 65
+  orig: 256, 128
+  offset: 46, 21
+  index: -1
+fx/g1
+  rotate: false
+  xy: 561, 72
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+houjiao
+  rotate: false
+  xy: 604, 232
+  size: 71, 65
+  orig: 71, 65
+  offset: 0, 0
+  index: -1
+jiao
+  rotate: false
+  xy: 604, 232
+  size: 71, 65
+  orig: 71, 65
+  offset: 0, 0
+  index: -1
+houxiaobi
+  rotate: false
+  xy: 222, 9
+  size: 207, 95
+  orig: 211, 99
+  offset: 2, 2
+  index: -1
+xiaobi
+  rotate: false
+  xy: 222, 9
+  size: 207, 95
+  orig: 211, 99
+  offset: 2, 2
+  index: -1
+jianjia
+  rotate: false
+  xy: 431, 2
+  size: 85, 109
+  orig: 89, 113
+  offset: 2, 2
+  index: -1
+shenti
+  rotate: false
+  xy: 2, 92
+  size: 182, 205
+  orig: 182, 205
+  offset: 0, 0
+  index: -1

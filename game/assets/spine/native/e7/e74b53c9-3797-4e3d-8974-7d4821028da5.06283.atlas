@@ -1,0 +1,139 @@
+
+xiaoqiao.png
+size: 362,647
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 325, 138
+  size: 19, 54
+  orig: 23, 58
+  offset: 2, 2
+  index: -1
+DBJ
+  rotate: false
+  xy: 325, 254
+  size: 30, 38
+  orig: 35, 42
+  offset: 3, 2
+  index: -1
+DT
+  rotate: false
+  xy: 325, 294
+  size: 19, 59
+  orig: 23, 63
+  offset: 2, 2
+  index: -1
+QZ
+  rotate: false
+  xy: 2, 5
+  size: 71, 48
+  orig: 71, 48
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 318, 46
+  size: 39, 90
+  orig: 39, 91
+  offset: 0, 1
+  index: -1
+T
+  rotate: false
+  xy: 255, 104
+  size: 61, 61
+  orig: 65, 65
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 132, 5
+  size: 101, 75
+  orig: 105, 79
+  offset: 2, 2
+  index: -1
+WQ
+  rotate: false
+  xy: 2, 425
+  size: 350, 220
+  orig: 350, 220
+  offset: 0, 0
+  index: -1
+WQ1
+  rotate: false
+  xy: 132, 205
+  size: 126, 218
+  orig: 131, 222
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 325, 194
+  size: 19, 58
+  orig: 23, 62
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 325, 355
+  size: 35, 68
+  orig: 36, 69
+  offset: 1, 0
+  index: -1
+XTJ
+  rotate: false
+  xy: 255, 75
+  size: 40, 27
+  orig: 40, 65
+  offset: 0, 1
+  index: -1
+YF
+  rotate: false
+  xy: 310, 27
+  size: 36, 17
+  orig: 41, 21
+  offset: 2, 2
+  index: -1
+YJ
+  rotate: false
+  xy: 346, 339
+  size: 11, 14
+  orig: 15, 18
+  offset: 2, 2
+  index: -1
+fx/g1
+  rotate: false
+  xy: 260, 167
+  size: 63, 256
+  orig: 64, 256
+  offset: 1, 0
+  index: -1
+fx/g2
+  rotate: false
+  xy: 132, 82
+  size: 121, 121
+  orig: 128, 128
+  offset: 4, 3
+  index: -1
+fx/g3
+  rotate: false
+  xy: 2, 55
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/g4
+  rotate: false
+  xy: 2, 185
+  size: 128, 238
+  orig: 128, 256
+  offset: 0, 6
+  index: -1
+fx/g5
+  rotate: false
+  xy: 235, 2
+  size: 73, 71
+  orig: 116, 116
+  offset: 22, 26
+  index: -1

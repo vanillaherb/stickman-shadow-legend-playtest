@@ -1,0 +1,160 @@
+
+yangyuhuan.png
+size: 365,511
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 344, 431
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 344, 431
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+XB
+  rotate: false
+  xy: 344, 431
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+DBJ
+  rotate: false
+  xy: 2, 122
+  size: 25, 26
+  orig: 29, 30
+  offset: 2, 2
+  index: -1
+JH
+  rotate: false
+  xy: 269, 39
+  size: 79, 79
+  orig: 83, 83
+  offset: 2, 2
+  index: -1
+PD1
+  rotate: false
+  xy: 172, 217
+  size: 34, 292
+  orig: 34, 294
+  offset: 0, 1
+  index: -1
+PD2
+  rotate: false
+  xy: 2, 150
+  size: 26, 359
+  orig: 26, 359
+  offset: 0, 0
+  index: -1
+QZ
+  rotate: false
+  xy: 208, 324
+  size: 83, 185
+  orig: 85, 186
+  offset: 1, 1
+  index: -1
+QZH
+  rotate: false
+  xy: 293, 347
+  size: 49, 162
+  orig: 49, 162
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 304, 201
+  size: 47, 144
+  orig: 47, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 198, 120
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 208, 184
+  size: 94, 138
+  orig: 98, 143
+  offset: 2, 2
+  index: -1
+WQ
+  rotate: false
+  xy: 30, 233
+  size: 94, 276
+  orig: 98, 280
+  offset: 2, 2
+  index: -1
+WQ2
+  rotate: false
+  xy: 126, 233
+  size: 44, 276
+  orig: 48, 280
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 212, 5
+  size: 23, 22
+  orig: 27, 26
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 158, 112
+  size: 38, 103
+  orig: 39, 105
+  offset: 1, 1
+  index: -1
+YD
+  rotate: false
+  xy: 262, 120
+  size: 50, 62
+  orig: 55, 66
+  offset: 3, 2
+  index: -1
+YF
+  rotate: false
+  xy: 212, 29
+  size: 55, 89
+  orig: 55, 90
+  offset: 0, 0
+  index: -1
+YY
+  rotate: false
+  xy: 304, 187
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+fx/g1
+  rotate: false
+  xy: 2, 2
+  size: 103, 106
+  orig: 128, 128
+  offset: 12, 10
+  index: -1
+fx/g2
+  rotate: false
+  xy: 107, 5
+  size: 103, 103
+  orig: 128, 128
+  offset: 14, 12
+  index: -1
+fx/w
+  rotate: false
+  xy: 30, 110
+  size: 126, 121
+  orig: 128, 128
+  offset: 2, 1
+  index: -1

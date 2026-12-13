@@ -1,0 +1,174 @@
+
+jiangziya.png
+size: 809,437
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+DB
+  rotate: false
+  xy: 759, 23
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+DBJ
+  rotate: false
+  xy: 493, 210
+  size: 66, 66
+  orig: 70, 70
+  offset: 2, 2
+  index: -1
+DT
+  rotate: false
+  xy: 752, 293
+  size: 19, 78
+  orig: 23, 82
+  offset: 2, 2
+  index: -1
+JJ
+  rotate: false
+  xy: 499, 320
+  size: 115, 115
+  orig: 119, 119
+  offset: 2, 2
+  index: -1
+JJH
+  rotate: false
+  xy: 616, 359
+  size: 100, 76
+  orig: 104, 81
+  offset: 2, 2
+  index: -1
+QZ
+  rotate: false
+  xy: 372, 278
+  size: 125, 157
+  orig: 125, 158
+  offset: 0, 0
+  index: -1
+ST
+  rotate: false
+  xy: 675, 213
+  size: 32, 144
+  orig: 32, 144
+  offset: 0, 0
+  index: -1
+T
+  rotate: false
+  xy: 718, 373
+  size: 62, 62
+  orig: 66, 66
+  offset: 2, 2
+  index: -1
+TF
+  rotate: false
+  xy: 656, 101
+  size: 91, 110
+  orig: 95, 114
+  offset: 2, 2
+  index: -1
+WQ
+  rotate: false
+  xy: 2, 3
+  size: 135, 432
+  orig: 135, 432
+  offset: 0, 0
+  index: -1
+XB
+  rotate: false
+  xy: 784, 23
+  size: 23, 82
+  orig: 27, 86
+  offset: 2, 2
+  index: -1
+XBJ
+  rotate: false
+  xy: 749, 107
+  size: 34, 74
+  orig: 38, 78
+  offset: 2, 2
+  index: -1
+XT
+  rotate: false
+  xy: 709, 256
+  size: 41, 101
+  orig: 43, 103
+  offset: 1, 1
+  index: -1
+YD
+  rotate: false
+  xy: 749, 183
+  size: 51, 71
+  orig: 55, 75
+  offset: 2, 2
+  index: -1
+YJ
+  rotate: false
+  xy: 139, 11
+  size: 22, 15
+  orig: 26, 19
+  offset: 2, 2
+  index: -1
+fx/dg
+  rotate: false
+  xy: 561, 213
+  size: 112, 105
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+fx/dg1
+  rotate: false
+  xy: 326, 72
+  size: 210, 135
+  orig: 232, 232
+  offset: 0, 78
+  index: -1
+fx/dg2
+  rotate: false
+  xy: 139, 209
+  size: 231, 226
+  orig: 232, 232
+  offset: 1, 3
+  index: -1
+fx/dg3
+  rotate: false
+  xy: 372, 217
+  size: 119, 59
+  orig: 128, 128
+  offset: 4, 65
+  index: -1
+fx/g1
+  rotate: false
+  xy: 541, 12
+  size: 119, 77
+  orig: 128, 128
+  offset: 9, 0
+  index: -1
+fx/g2
+  rotate: false
+  xy: 326, 14
+  size: 213, 56
+  orig: 232, 68
+  offset: 5, 6
+  index: -1
+fx/g3
+  rotate: false
+  xy: 538, 91
+  size: 116, 117
+  orig: 128, 128
+  offset: 8, 6
+  index: -1
+fx/g4
+  rotate: false
+  xy: 662, 2
+  size: 95, 97
+  orig: 128, 128
+  offset: 15, 18
+  index: -1
+fx/gd
+  rotate: false
+  xy: 139, 28
+  size: 185, 179
+  orig: 232, 232
+  offset: 20, 28
+  index: -1

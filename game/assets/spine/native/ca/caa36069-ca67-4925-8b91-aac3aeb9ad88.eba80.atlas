@@ -1,0 +1,27 @@
+
+NewProject.png
+size: 122,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+光圈
+  rotate: false
+  xy: 74, 73
+  size: 46, 45
+  orig: 46, 45
+  offset: 0, 0
+  index: -1
+小手
+  rotate: false
+  xy: 2, 42
+  size: 70, 76
+  orig: 70, 76
+  offset: 0, 0
+  index: -1
+线
+  rotate: false
+  xy: 2, 28
+  size: 12, 12
+  orig: 12, 12
+  offset: 0, 0
+  index: -1

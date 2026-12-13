@@ -1,0 +1,1 @@
+[1,0,0,[["cc.AnimationClip",["_name","_duration","curveData"],0]],[[0,0,1,2,4]],[[0,"panel",0.5,{"paths":{"panel":{"props":{"opacity":[{"curve":"linear","frame":0,"value":0},{"frame":0.5,"value":255}],"y":[{"frame":0,"value":-100,"curve":[0.18,0.89,0.31,1.21]},{"frame":0.5,"value":0}]}}}}]],0,0,[],[],[]]
